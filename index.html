@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas Business Entities Explorer</title>
+    <meta name="description" content="Explore the main types of business entities in Texas and find the right fit for your business.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="blur-sphere sphere-1"></div>
+        <div class="blur-sphere sphere-2"></div>
+        <div class="blur-sphere sphere-3"></div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">State of Texas Business Code</div>
+            <h1>Architect Your <span class="text-gradient">Business</span></h1>
+            <p>A strategic guide to the main types of business entities in Texas, highlighting their key characteristics, benefits, and differences.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="category-section">
+            <h2 class="category-title">Corporations</h2>
+            <div class="grid" id="grid-corporations">
+                <!-- Data populated by script.js -->
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">Limited Liability Companies (LLCs)</h2>
+            <div class="grid" id="grid-llcs">
+                <!-- Data populated by script.js -->
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">Partnerships & Others</h2>
+            <div class="grid" id="grid-partnerships">
+                <!-- Data populated by script.js -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal for Detailed View -->
+    <div class="modal-overlay" id="entityModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-badge" id="modalCategory">Category</span>
+                <h3 id="modalTitle">Entity Title</h3>
+            </div>
+            <div class="modal-body" id="modalContent">
+                <!-- Detailed content goes here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
